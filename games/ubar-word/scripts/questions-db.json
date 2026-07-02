@@ -1,0 +1,4434 @@
+{
+  "fde1ec26-99c5-403b-93a2-051335ff05de": {
+    "word": "كتب",
+    "hint": "اخذ",
+    "answer": "كسب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "7ccfda4d-fb50-4dd0-8df1-3cc2a8a49a6e": {
+    "word": "صبر",
+    "hint": "طائر جارح",
+    "answer": "صقر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3214a1ec-5cd0-4840-8fd5-144dd3c3e094": {
+    "word": "نسر",
+    "hint": "انتصار",
+    "answer": "نصر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c68f3f2f-be68-46ca-b376-4b488ac9426e": {
+    "word": "بحر",
+    "hint": "سكان الارض",
+    "answer": "بشر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3d815d5a-4d6a-42fb-b78f-171fa25852e8": {
+    "word": "قلم",
+    "hint": "انعدام الانصاف",
+    "answer": "ظلم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e90c72e8-fa0f-4981-adec-89eb8d5b331f": {
+    "word": "لين",
+    "hint": "نغمة",
+    "answer": "لحن",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0f3328a0-ee09-46dc-9a7c-852353ebf1c4": {
+    "word": "بطل",
+    "hint": "متين قوي",
+    "answer": "صلب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "824dfea8-cd6c-40cb-965c-08aa0c8d9b73": {
+    "word": "حزب",
+    "hint": "صراع، نزاع",
+    "answer": "حرب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e7aac248-b64d-464b-b551-361c4361c5b8": {
+    "word": "شمع",
+    "hint": "اتحاد الاجزاء",
+    "answer": "شمل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f6ba7f67-dbbf-45d8-88b5-a26f812cdcef": {
+    "word": "خطب",
+    "hint": "مدفاة",
+    "answer": "حطب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d3dedc23-fd7c-4aa3-881d-78d9307ba663": {
+    "word": "قلم",
+    "hint": "حجم ضئيل",
+    "answer": "قزم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fe92a99b-ed9e-4872-ae5a-6dc9e69eead1": {
+    "word": "قول",
+    "hint": "رماية",
+    "answer": "قوس",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9100e760-f649-4020-a5c1-ac5124c25ea5": {
+    "word": "عطر",
+    "hint": "خير السماء",
+    "answer": "مطر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e9d48919-5afc-4b48-8744-25c4918df724": {
+    "word": "طحن",
+    "hint": "طاقة",
+    "answer": "شحن",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "aaa37f69-aa0d-425e-9831-f1f1a5443a35": {
+    "word": "بلد",
+    "hint": "طبقة خارجية",
+    "answer": "جلد",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "44273369-8b1f-4a24-86e7-732ea1dfd72b": {
+    "word": "صلب",
+    "hint": "تسوية خلاف",
+    "answer": "صلح",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8aca3d3f-fd01-4035-ad73-be3668f2202d": {
+    "word": "ضوء",
+    "hint": "ضرر",
+    "answer": "سوء",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "cf270579-abe6-4523-a8de-b0cbc224f767": {
+    "word": "شهر",
+    "hint": "نص ادبي",
+    "answer": "شعر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "7052f64a-fca3-4816-b79e-9076325f1854": {
+    "word": "ظرف",
+    "hint": "انفاق",
+    "answer": "صرف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6c91260b-e65d-4808-b7d8-df67e51ce284": {
+    "word": "ثوم",
+    "hint": "راحة",
+    "answer": "نوم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1e82704a-3e69-44b9-acfd-e14f89d7d1b0": {
+    "word": "قفز",
+    "hint": "هيكل معدني",
+    "answer": "قفص",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f7881918-8515-4043-9510-62326f4a6755": {
+    "word": "بصر",
+    "hint": "عنصر غذائي",
+    "answer": "بصل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0fb669d6-d6ea-4d78-aea6-b9a184b9659f": {
+    "word": "ضحك",
+    "hint": "فترة الصباح",
+    "answer": "ضحى",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0f942191-5930-4549-ae7c-f2a9db13baa1": {
+    "word": "صلب",
+    "hint": "عسير",
+    "answer": "صعب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d3c93cf5-c2c6-43e0-9d51-e23891bb61af": {
+    "word": "بحر",
+    "hint": "استكشاف",
+    "answer": "بحث",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "88cc1460-c0fc-493e-bf65-f214cda99d2f": {
+    "word": "قبل",
+    "hint": "جريمة",
+    "answer": "قتل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "28dce516-8953-4a59-98b7-74834c4dc8bc": {
+    "word": "ضرس",
+    "hint": "رنين",
+    "answer": "جرس",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8fa43c83-afad-4fdd-9175-43a4dcedfe0f": {
+    "word": "شكل",
+    "hint": "توقف الاطراف",
+    "answer": "شلل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2e333adc-4d9e-4da9-80d1-37a97e5e2bad": {
+    "word": "قطة",
+    "hint": "خليج",
+    "answer": "قطر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6cedfda1-376e-4df0-8d2d-1220331f6635": {
+    "word": "صدى",
+    "hint": "بحر",
+    "answer": "صدف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6ae1ebda-f7b4-496f-8b23-57c5edf8b5ee": {
+    "word": "ذيل",
+    "hint": "خرطوم",
+    "answer": "فيل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "435688fe-d714-44ae-a7d7-7fd8ec1443ca": {
+    "word": "هدم",
+    "hint": "غاية",
+    "answer": "هدف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9a0e8c90-c679-41e6-b625-5095485bc912": {
+    "word": "ربح",
+    "hint": "اضحية",
+    "answer": "ذبح",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0946120e-372d-48af-8e4e-d7d069026ecf": {
+    "word": "حزن",
+    "hint": "حجم",
+    "answer": "وزن",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3c6b21b8-77dd-484a-920e-a5a16945c161": {
+    "word": "دسم",
+    "hint": "مساندة",
+    "answer": "دعم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3d868c8c-37e5-470f-9c32-13c2d90244f2": {
+    "word": "فرن",
+    "hint": "فترة زمنية",
+    "answer": "قرن",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "abe07ca2-ecc7-426e-8d7f-a2c2ba2c3a4a": {
+    "word": "برد",
+    "hint": "شحنة بريدية",
+    "answer": "طرد",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f4c65ea6-273a-4c5b-9f2f-be2daf50d067": {
+    "word": "نار",
+    "hint": "مجرى ماء",
+    "answer": "نهر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9348a976-cfd7-4f13-952f-a1f91d2dd0d6": {
+    "word": "موت",
+    "hint": "حيوان ضخم",
+    "answer": "حوت",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "58510de0-326d-488a-a244-5e4ee679326d": {
+    "word": "ظهر",
+    "hint": "تقليم",
+    "answer": "ظفر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8721b6a9-7c3c-4304-bc14-197b441459a7": {
+    "word": "هرب",
+    "hint": "معلم تاريخي",
+    "answer": "هرم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a3184db1-fec2-4da7-b8d4-0d07c55958e6": {
+    "word": "حبر",
+    "hint": "نبأ عاجل",
+    "answer": "خبر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ae5d5674-9cb6-43de-ac17-46bc639e5c2e": {
+    "word": "قلب",
+    "hint": "حيوان",
+    "answer": "كلب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e2d59f0f-12f1-4178-8938-6a7f3fc16951": {
+    "word": "سيف",
+    "hint": "فصول السنة",
+    "answer": "صيف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ffd6b896-062f-4c74-af49-5a5b42fa38ee": {
+    "word": "درج",
+    "hint": "بناء مرتفع",
+    "answer": "برج",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "745976d5-58f4-4300-9791-01417d60dea8": {
+    "word": "نهر",
+    "hint": "زمن طويل",
+    "answer": "دهر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d5b83af3-911e-45b6-869c-f1e2b1e82f32": {
+    "word": "جمل",
+    "hint": "ارتفاع",
+    "answer": "جبل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e529a511-d7b7-425b-87f2-996b0806a662": {
+    "word": "قمر",
+    "hint": "نخيل",
+    "answer": "تمر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "798a92f0-680f-4094-a6dd-8f1cd18da925": {
+    "word": "ثور",
+    "hint": "ضوء",
+    "answer": "نور",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1c57da54-96aa-4413-82e0-eac290ba170f": {
+    "word": "بقر",
+    "hint": "حالة اقتصادية",
+    "answer": "فقر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4bbea073-3f57-4104-8455-d96d3baf9454": {
+    "word": "لبس",
+    "hint": "شراب ابيض",
+    "answer": "لبن",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4096963e-1028-45fa-812e-f18c50e3c483": {
+    "word": "جار",
+    "hint": "دفء",
+    "answer": "حار",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f9d65f4b-8af3-404b-922e-60fab87623f4": {
+    "word": "طفل",
+    "hint": "حدث سعيد",
+    "answer": "حفل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8c687a39-9752-4438-b9ad-737d8c2a0331": {
+    "word": "حبر",
+    "hint": "تحمل",
+    "answer": "صبر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ef8af2d0-f6fb-456c-be45-b60858840237": {
+    "word": "رسب",
+    "hint": "فن بصري",
+    "answer": "رسم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fdf6f11f-3653-4e74-9382-f38035cbada4": {
+    "word": "ارض",
+    "hint": "حالة صحية",
+    "answer": "مرض",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "63095d1a-198c-4998-b32a-9ac85238fc59": {
+    "word": "ربح",
+    "hint": "اداة صيد",
+    "answer": "رمح",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fff263a3-fca7-4677-a738-08f175645a9a": {
+    "word": "كوب",
+    "hint": "لباس",
+    "answer": "ثوب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "65b6c279-cf9e-416b-a462-6eb70c9c9fce": {
+    "word": "سمع",
+    "hint": "كائن بحري",
+    "answer": "سمك",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d6778b08-4066-4736-bd9c-3bc9526bcf74": {
+    "word": "جذب",
+    "hint": "ماء",
+    "answer": "عذب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f09760e9-6806-4bc8-b2fe-19b19c20d707": {
+    "word": "جمل",
+    "hint": "تربة",
+    "answer": "رمل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b93095c6-72ac-40f6-99d5-2e59be023820": {
+    "word": "ظرف",
+    "hint": "حافة الشيء",
+    "answer": "طرف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "adc0b6e4-62f0-4d8b-b0f3-dbd3fb43b005": {
+    "word": "كنب",
+    "hint": "نفاق",
+    "answer": "كذب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bffa4667-7158-4212-8f0a-618c1c7bc4ec": {
+    "word": "فني",
+    "hint": "رعب",
+    "answer": "جني",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ebba2068-fd76-4909-83dc-15109be43d2c": {
+    "word": "فوق",
+    "hint": "شراء",
+    "answer": "سوق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "98887055-1829-4d4e-bad7-eb2345e5d276": {
+    "word": "فول",
+    "hint": "عرض",
+    "answer": "طول",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "36453e94-cc1b-4b0c-a486-55924dcaa3d3": {
+    "word": "بيع",
+    "hint": "مأوى",
+    "answer": "بيت",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "34d6f263-0213-4451-b2fd-fa6b0c4cecc4": {
+    "word": "جلب",
+    "hint": "عضو",
+    "answer": "قلب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9ee8cfc2-554f-4a7a-a5c4-a5dc3415208b": {
+    "word": "حجم",
+    "hint": "بالسماء",
+    "answer": "نجم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "87e01570-1b66-4e4d-8a63-234e61748f34": {
+    "word": "حار",
+    "hint": "زيارة",
+    "answer": "جار",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5c6ef267-0c7a-4740-b524-bdb1429178d1": {
+    "word": "يوم",
+    "hint": "رمضان",
+    "answer": "صوم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ba3e25ab-5ed8-4542-843f-6bc0800b557c": {
+    "word": "عقل",
+    "hint": "تغيير مكان",
+    "answer": "نقل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2288060b-82bd-4352-bab7-ba7d8eb4a136": {
+    "word": "قمر",
+    "hint": "قضاء",
+    "answer": "قدر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b7476e41-7cb7-4010-8614-5d725ea65d35": {
+    "word": "شجر",
+    "hint": "من جبل",
+    "answer": "حجر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "05b8587c-ceef-47c4-8c24-a6bcd575d713": {
+    "word": "فجر",
+    "hint": "اعتزاز",
+    "answer": "فخر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "97b21ab0-4668-4e72-aae9-5bdeb84f16f3": {
+    "word": "بخل",
+    "hint": "تمر",
+    "answer": "نخل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b7dca1bb-26aa-4d95-9a6a-412a0bd82df6": {
+    "word": "دار",
+    "hint": "لهب",
+    "answer": "نار",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "15209df2-586f-4881-aaeb-d8ac62dfb9c4": {
+    "word": "باب",
+    "hint": "سن حاد",
+    "answer": "ناب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2a200047-0db1-4fb3-b6c8-e93e887e8176": {
+    "word": "جبل",
+    "hint": "شد",
+    "answer": "حبل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ea3e97ef-cbd3-42d8-aaf9-60440bdbce6e": {
+    "word": "عجن",
+    "hint": "عرب",
+    "answer": "عجم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "842cc4da-1cc9-4005-bc3a-5b680a647b7a": {
+    "word": "كبر",
+    "hint": "اصابة",
+    "answer": "كسر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "de8737d1-2765-45f2-af39-d07b77ecd9be": {
+    "word": "خلف",
+    "hint": "الصحابة والتابعون",
+    "answer": "سلف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c6d0620b-0aab-4966-a38f-017cc12dce64": {
+    "word": "شكر",
+    "hint": "تسبيح",
+    "answer": "ذكر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "65bc48cd-a863-45ea-b927-d1b4362d4266": {
+    "word": "صوم",
+    "hint": "الامانة",
+    "answer": "صون",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c808c1b1-a3d5-4305-bcca-009f0aaeba9c": {
+    "word": "ثاب",
+    "hint": "الرجوع للّه",
+    "answer": "تاب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "84655f1b-d817-4a64-8fd8-dc0e09ed1671": {
+    "word": "دعم",
+    "hint": "سؤال الله",
+    "answer": "دعا",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e23af651-25e8-48d6-813e-3886d0eb2f07": {
+    "word": "خبر",
+    "hint": "الانتظار",
+    "answer": "صبر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e17e5232-e121-459a-9c0f-d4cd91161ffc": {
+    "word": "ورم",
+    "hint": "سخاء",
+    "answer": "كرم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "56f35e6a-3e0d-42fe-a8e4-f28e20c33410": {
+    "word": "نفق",
+    "hint": "تحدث",
+    "answer": "نطق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "91c45b0e-7417-40e9-81d8-8e0359825710": {
+    "word": "عنـب",
+    "hint": "اللوم والإدلال",
+    "answer": "عتب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "22fe75b0-605c-42a4-9895-a87e88ffd4d6": {
+    "word": "رفض",
+    "hint": "اللين",
+    "answer": "رفق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "396d587d-3d98-4a9c-9692-2e17236fa3ef": {
+    "word": "حمل",
+    "hint": "تمر",
+    "answer": "بلح",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1d816f41-7c6a-45fd-9184-45e21b1fa445": {
+    "word": "رفع",
+    "hint": "صد الشيء",
+    "answer": "دفع",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6949cfc2-ee6c-4887-a58f-5dcb9ce237fe": {
+    "word": "بتر",
+    "hint": "كتم العيب",
+    "answer": "ستر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "eef4d9e7-d390-4283-acb9-30484ff068c4": {
+    "word": "فأر",
+    "hint": "صوت الاسد",
+    "answer": "زأر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0a36fa6b-494f-4dc6-bea1-ba2d3636274c": {
+    "word": "حشد",
+    "hint": "جمع الناس",
+    "answer": "حشر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4d6b596b-9a95-4198-8be8-9bd5105a5e2d": {
+    "word": "قطع",
+    "hint": "أخذ الثمار",
+    "answer": "قطف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9a34380f-de10-4d12-9d7a-f9e92817be28": {
+    "word": "صعق",
+    "hint": "أصاب بالقول",
+    "answer": "صدق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "03eed46a-9c17-4e98-a800-fa30b0273389": {
+    "word": "دمع",
+    "hint": "يذوب بالحرارة",
+    "answer": "شمع",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f1821711-304a-4bbf-ad35-f9662bf2c017": {
+    "word": "ضبط",
+    "hint": "نزول",
+    "answer": "هبط",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1acc201a-a3d5-4a44-ab31-e19c63024b36": {
+    "word": "شاع",
+    "hint": "فقدان الشيء",
+    "answer": "ضاع",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "40fcd93e-9437-469b-9036-1e2ada4c08ea": {
+    "word": "هدم",
+    "hint": "غلب خصمه",
+    "answer": "هزم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "665dca3c-56ea-4c08-bc39-2fd19110df50": {
+    "word": "فلق",
+    "hint": "طار وعلا",
+    "answer": "حلق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2345741a-6bd3-45bd-8e78-9af7bbf656d4": {
+    "word": "وهب",
+    "hint": "سرق",
+    "answer": "نهب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9b5a62b5-0167-434f-86e7-35a54545434e": {
+    "word": "ضاق",
+    "hint": "جرب الطعم",
+    "answer": "ذاق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "44cdfc1d-9475-4be4-953a-40d6e77f0f8c": {
+    "word": "دبغ",
+    "hint": "تغيير اللون",
+    "answer": "صبغ",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "61552f68-bedc-415e-9129-1fe09a709567": {
+    "word": "أرز",
+    "hint": "فاكهة",
+    "answer": "كرز",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2f2c2a30-1d7f-46f5-911f-765c45692436": {
+    "word": "بسط",
+    "hint": "منتصف الشيء",
+    "answer": "وسط",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "65a8a675-5c13-497b-80b2-973679d83d9e": {
+    "word": "نيل",
+    "hint": "يزن الشيء",
+    "answer": "كيل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "68b33987-1932-4f6c-aa90-7067ee93d425": {
+    "word": "راع",
+    "hint": "انتشار الخبر",
+    "answer": "شاع",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5aced5a7-6008-44d3-a3d3-6a71ca688e0f": {
+    "word": "بطل",
+    "hint": "نزول المطر",
+    "answer": "هطل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "45c187b6-5558-473b-a235-c2895a50c798": {
+    "word": "وشي",
+    "hint": "اشارة وإلهام",
+    "answer": "وحي",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6300d040-c74e-4d19-9114-2c8527a586f0": {
+    "word": "روض",
+    "hint": "بيت السمك",
+    "answer": "حوض",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a2486989-563e-430c-9dcd-f162680e838d": {
+    "word": "نفي",
+    "hint": "منع",
+    "answer": "نهى",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6bfb1fa1-83ac-490a-9ed0-f08fda289260": {
+    "word": "خطب",
+    "hint": "مشي",
+    "answer": "خطو، خطى، خطي، خطا",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bb49dfdb-ffcb-4885-81ed-351181901408": {
+    "word": "ضرب",
+    "hint": "جماعة طيور",
+    "answer": "سرب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3311a790-b4af-4b31-b923-2edaac5ea0ca": {
+    "word": "فاد",
+    "hint": "ترأس الجيش",
+    "answer": "قاد",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ef447fa3-1c5d-4817-86b9-bba61f9a9bc0": {
+    "word": "فغر",
+    "hint": "فم",
+    "answer": "ثغر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "417cccb5-867f-40e1-ab99-9649c241ffae": {
+    "word": "شمل",
+    "hint": "حشرات",
+    "answer": "نمل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f40d79cc-2192-4d4f-aed8-33bf8dd74913": {
+    "word": "أمي",
+    "hint": "شعور",
+    "answer": "أمل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "924ed865-31cb-478b-8ac4-bf8dc227e6f9": {
+    "word": "قمر",
+    "hint": "نبات",
+    "answer": "تمر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "cb8f9471-8938-43c0-9138-a5f8008611c9": {
+    "word": "خوخ",
+    "hint": "بيت صغير",
+    "answer": "كوخ",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "811d96c7-f079-4862-9e5f-0f38acb11a15": {
+    "word": "نار",
+    "hint": "ضوء",
+    "answer": "نور",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "11d39c70-0746-4fe5-87dd-9564445c1e8b": {
+    "word": "ذئب",
+    "hint": "معدن",
+    "answer": "ذهب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e5bc135b-78e5-4a0b-9bc3-7668c51a12bb": {
+    "word": "سرق",
+    "hint": "سهر",
+    "answer": "أرق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "954c0c4e-1f49-40bb-9f6d-d9003c4a9c70": {
+    "word": "بحر",
+    "hint": "تعويذة",
+    "answer": "سحر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "7bced012-7069-4785-b196-eee1be885951": {
+    "word": "باب",
+    "hint": "سن حاد",
+    "answer": "ناب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "51a43cbc-675e-49c4-a4f8-39b9ed81a726": {
+    "word": "نهر",
+    "hint": "مفترس",
+    "answer": "نمر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c47156b8-9540-4300-ba48-fde2e9b61a31": {
+    "word": "برد",
+    "hint": "نبات",
+    "answer": "ورد",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "321c7be3-56a6-4613-a53e-a7474922df9a": {
+    "word": "كلب",
+    "hint": "عضو",
+    "answer": "قلب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4724048c-b050-4ca0-acb3-54d3c28a3d6c": {
+    "word": "رمل",
+    "hint": "وداع",
+    "answer": "رحل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "dc6e3f6a-729b-4a40-a750-4eb30734ded4": {
+    "word": "شمس",
+    "hint": "حاسة",
+    "answer": "لمس",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "742023f0-4739-470c-a2e3-6989de1bac67": {
+    "word": "موج",
+    "hint": "شريك",
+    "answer": "زوج",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "45b88f20-6481-47f4-a747-5f0160f72304": {
+    "word": "درج",
+    "hint": "طريق",
+    "answer": "درب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c8ed61e1-803f-468d-b726-8d3827ec2ab2": {
+    "word": "شرب",
+    "hint": "طريق",
+    "answer": "درب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5057bbeb-aa2e-466a-a693-3fecb6b1d743": {
+    "word": "بهق",
+    "hint": "آلة موسيقية",
+    "answer": "بوق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d01077b0-4d0c-41d3-a666-209cce8bb564": {
+    "word": "زال",
+    "hint": "كوكب",
+    "answer": "زحل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4c3997ae-49ba-42b8-af3b-baae1c741334": {
+    "word": "وحم",
+    "hint": "موضع الجنين",
+    "answer": "رحم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "38ab074f-999d-42c6-acb4-311a259de69d": {
+    "word": "ذوق",
+    "hint": "شعور",
+    "answer": "شوق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "467c3571-f201-4a31-91b5-918633294026": {
+    "word": "نوم",
+    "hint": "حسرة",
+    "answer": "ندم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ea3ca8c1-73f6-48af-866c-627061639bd9": {
+    "word": "كسب",
+    "hint": "إصابة",
+    "answer": "كسر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b48b3231-a6af-4ef9-8f69-e5897aea49d4": {
+    "word": "فوز",
+    "hint": "مكسرات",
+    "answer": "جوز",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1daf6657-7db1-438c-973d-e323d6aecaa7": {
+    "word": "حجر",
+    "hint": "قلم",
+    "answer": "حبر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "65ba43cc-b76a-4d27-956d-d43a550e8c0d": {
+    "word": "فطر",
+    "hint": "وقت السكون",
+    "answer": "فجر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8941ed0d-74a6-4d8a-889d-e39e0619b5d7": {
+    "word": "برز",
+    "hint": "طعام",
+    "answer": "أرز",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e2d946ca-e5ce-4d0c-921a-2fb4ecbd00ea": {
+    "word": "مفك",
+    "hint": "طيب فاخر",
+    "answer": "مسك",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5c44882c-63f6-4a46-8e61-06014a5693c4": {
+    "word": "ظفر",
+    "hint": "هجر الدار",
+    "answer": "سفر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "047ed8e2-8f7f-4b96-8b4f-8c99c42d390a": {
+    "word": "كسل",
+    "hint": "فيه شفاء",
+    "answer": "عسل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e130a030-e429-4903-b82b-c67a68eae365": {
+    "word": "قول",
+    "hint": "وحش",
+    "answer": "غول",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "10ce69dd-5c45-432c-b8b8-471ba67b2322": {
+    "word": "متر",
+    "hint": "شدة وصلابة",
+    "answer": "متن",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a96e92f9-e9bd-426d-9cd2-307412986311": {
+    "word": "ريم",
+    "hint": "قهر شديد",
+    "answer": "ضيم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d941f3ff-651d-4be6-b1bb-18cbec6f5580": {
+    "word": "جرح",
+    "hint": "ضحك ولعب",
+    "answer": "مرح",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3f639235-9db0-4097-8a88-0ce171916090": {
+    "word": "حجر",
+    "hint": "غدار",
+    "answer": "بحر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "219dd9e4-1e45-4cd2-91b3-343255699199": {
+    "word": "فأر",
+    "hint": "جائزة",
+    "answer": "كأس",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "73f4cac2-a319-4ea4-abcf-bbc5433629c0": {
+    "word": "كعب",
+    "hint": "رفيق القهوة",
+    "answer": "كعك",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2103f0a2-c7b7-4ab1-9ea6-e00c865a8e9b": {
+    "word": "رقم",
+    "hint": "موهبة",
+    "answer": "رسم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "186f7dfa-c6fa-4365-b6e9-425bb80d3e41": {
+    "word": "لمع",
+    "hint": "اجتماع",
+    "answer": "لمة",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "528d0fc1-5339-4f6a-83fb-c52d7709d824": {
+    "word": "قلم",
+    "hint": "دقات",
+    "answer": "قلب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ff4c63c8-442c-4066-b677-e5c919198aea": {
+    "word": "ربح",
+    "hint": "حركة الجو",
+    "answer": "ريح",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "62612b79-72ce-4d6e-a347-e71e35ad17ef": {
+    "word": "سمك",
+    "hint": "دهن الطبخ",
+    "answer": "سمن",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f4484a08-861f-4a33-9318-61580cec2bd2": {
+    "word": "أنا",
+    "hint": "وسط الوجه",
+    "answer": "أنف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8d5b6d88-985b-4dd4-be8f-c3f3c29332b6": {
+    "word": "اسم",
+    "hint": "بعد الخطأ",
+    "answer": "أسف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "36126de1-45e0-4d5a-8ae9-aa995a9ee55c": {
+    "word": "أرى",
+    "hint": "حزن شديد",
+    "answer": "أسى",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4aad60b3-cd30-43aa-96ac-87c43a223fc2": {
+    "word": "نجم",
+    "hint": "حكم قاسٍ",
+    "answer": "رجم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "604d4735-98ff-407a-bc37-e7eb43f4b823": {
+    "word": "صدر",
+    "hint": "شهر هجري",
+    "answer": "صفر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0e3568ec-86d0-4112-9081-4deb477aa8b8": {
+    "word": "لمس",
+    "hint": "يجذب النظر",
+    "answer": "لمع",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "61bb1489-f8f0-4108-a062-712603ef088e": {
+    "word": "ترف",
+    "hint": "رسالة",
+    "answer": "ظرف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "898670a9-7b2d-4d26-8023-68a39094a06e": {
+    "word": "سيف",
+    "hint": "جريان قوي",
+    "answer": "سيل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ade8a3df-1e1c-4c57-bcb5-e1995a66e545": {
+    "word": "بيت",
+    "hint": "سائل ذهبي",
+    "answer": "زيت",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c958487a-b1c7-44a6-ab66-2e4dca3a83e4": {
+    "word": "سير",
+    "hint": " حلو",
+    "answer": "سكر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "785f1e45-6ccc-4529-8e4b-19a66c6f6ca3": {
+    "word": "نفي",
+    "hint": "طريق مظلم",
+    "answer": "نفق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a99dd282-3296-41b1-ae2f-ec0aab55f1e9": {
+    "word": "عيش",
+    "hint": "جفاف",
+    "answer": "عطش",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "436a4dff-da21-421f-b004-c7d5b457ff73": {
+    "word": "سطح",
+    "hint": "هجوم واعتداء",
+    "answer": "سطو",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e2ca62ca-a5de-424a-abd6-8a6f8ad215c2": {
+    "word": "لعب",
+    "hint": "فتور القوة",
+    "answer": "تعب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bfc240c7-2c36-45ab-ba3a-81e8e8352311": {
+    "word": "ندم",
+    "hint": "أبو البشر",
+    "answer": "آدم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "581395e2-383d-4e17-b72d-6203a3f1e249": {
+    "word": "برج",
+    "hint": "سلم",
+    "answer": " درج ",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fc7b3cd9-68c3-41b2-baa0-39ec256da4ed": {
+    "word": "عين",
+    "hint": "فاكهة",
+    "answer": "تين",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ed8ad4da-d8ca-4d49-a5b8-ce26d81dd523": {
+    "word": "توت",
+    "hint": "حيوان",
+    "answer": "حوت",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0c6ee1f2-60fa-42e4-b42c-a4dbbb81a925": {
+    "word": "دار",
+    "hint": "قوارض",
+    "answer": "فار",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "85741360-5309-42ef-8639-a77a9a61f78e": {
+    "word": "ورد",
+    "hint": "شتاء",
+    "answer": "برد",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e23b9f89-1b6e-47d2-ac21-068f4f02899c": {
+    "word": "نور",
+    "hint": "حيوان",
+    "answer": "ثور",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a52476d6-5e3f-4584-98a8-7723cc96babf": {
+    "word": "صيف",
+    "hint": "سلاح",
+    "answer": "سيف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1ad28091-05b7-43dc-8b86-abdb8a7624d6": {
+    "word": "حمل",
+    "hint": "حيوان",
+    "answer": "جمل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0c69847c-1677-4133-8884-35c9d76f336c": {
+    "word": "تمر",
+    "hint": "سماء",
+    "answer": "قمر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "89cf0f2b-3e8f-4c92-9f8e-e3dd4d450ea4": {
+    "word": "زين",
+    "hint": "عقيدة",
+    "answer": "دين",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "24fbfdb2-8a48-478e-8c6f-d20093d8fb9f": {
+    "word": "عسل",
+    "hint": "تنظيف",
+    "answer": "غسل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1d451467-dea2-4626-94fc-6f38e4d697cc": {
+    "word": "نهر",
+    "hint": "فترة زمنية",
+    "answer": "شهر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "397267b4-7480-4f6d-9430-f66a1d3735a8": {
+    "word": "عشب",
+    "hint": "حطب",
+    "answer": "خشب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9a84e756-9871-4ab3-9c18-212674b9ad84": {
+    "word": "فحم",
+    "hint": "طعام",
+    "answer": "لحم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "cc5c06bc-18cb-44a0-b060-e1f72f101dde": {
+    "word": "موز",
+    "hint": "نجاح",
+    "answer": "فوز",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "995922ff-5a8d-4821-b56b-c14ee281fcdf": {
+    "word": "سور",
+    "hint": "حيوان",
+    "answer": "ثور",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "facac9cf-a6bb-4b8b-8648-254e79252d9d": {
+    "word": "ظرف",
+    "hint": "جزء من الكلمة",
+    "answer": "حرف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d3a41055-3047-4167-b86e-8235bef473b1": {
+    "word": "جرح",
+    "hint": "رياضيات",
+    "answer": "طرح",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d9d2f1be-8455-4fb7-bd1f-4032c4857d11": {
+    "word": "سجد",
+    "hint": "اكتشاف",
+    "answer": "وجد",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ce1af82e-7c70-4ccc-950e-223a3802a385": {
+    "word": "ردم",
+    "hint": "تأنيب ضمير",
+    "answer": "ندم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "7f30a770-b508-47d4-b9e3-8771d2db4682": {
+    "word": "يسر",
+    "hint": "صعوبة",
+    "answer": "عسر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "34594218-5f1e-477a-ac62-f6662a98b4f6": {
+    "word": "لبن",
+    "hint": "أكل",
+    "answer": "جبن",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8b1f1e41-397f-4310-b400-09c9051a5a92": {
+    "word": "كفر",
+    "hint": "طائرة",
+    "answer": "سفر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2965c73b-5f7a-4f16-ab4d-e5a316e39ec4": {
+    "word": "ثوب",
+    "hint": "كأس",
+    "answer": "كوب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ed577a01-b539-42dd-9db3-4fddf5fc13de": {
+    "word": "عنق",
+    "hint": "فواكه",
+    "answer": "عنب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "46afc768-4aa0-45ac-a8bd-280a076df040": {
+    "word": "خلف",
+    "hint": "الأجداد",
+    "answer": "سلف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "720a9f24-6438-4799-bbcf-27983c33d496": {
+    "word": "جمل",
+    "hint": "وظيفة",
+    "answer": "عمل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "84ce2345-caea-4c6d-9b59-aef014894cd7": {
+    "word": "مصل",
+    "hint": "حاد",
+    "answer": "نصل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "45a0de81-433f-45df-adec-162fb46c8551": {
+    "word": "حقل",
+    "hint": "تحريك",
+    "answer": "نقل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b596ecbb-128b-4173-9462-5617ece2ad48": {
+    "word": "سيل",
+    "hint": "حيوان",
+    "answer": "فيل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2eebe1fa-787c-4c14-97fb-b6b3a82f54e2": {
+    "word": "ملح",
+    "hint": "مستندات",
+    "answer": "ملف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a0ef04f1-45e1-463f-9b8a-e7a0d8026462": {
+    "word": "قلم",
+    "hint": "توتر",
+    "answer": "قلق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bbacccb6-2668-40e0-8c65-6d4569329612": {
+    "word": "قمر",
+    "hint": "حشرات",
+    "answer": "قمل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9a21bc05-f19b-49c3-9baa-a02b2236236b": {
+    "word": "ثور",
+    "hint": "ملابس",
+    "answer": "ثوب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3f9164e9-4894-4a32-9219-deb9871bf472": {
+    "word": "قوس",
+    "hint": "اسم",
+    "answer": "أوس",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6fe3cba1-e476-4a1f-b4e0-6234400bd0ad": {
+    "word": "سلم",
+    "hint": "راية",
+    "answer": "علم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3ea4c668-eb50-4f46-bfc8-38579eb70923": {
+    "word": "كلم",
+    "hint": "حيوان",
+    "answer": "كلب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a4274854-776c-4ac7-8077-957b0dbd3a8a": {
+    "word": "بلم",
+    "hint": "جرح",
+    "answer": "ألم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fcb182b5-0641-4c02-ab78-ef9c5af4c543": {
+    "word": "سكت",
+    "hint": "شقة",
+    "answer": "سكن",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "855e2065-3f39-4480-9e44-1ae093d261b5": {
+    "word": "سرم",
+    "hint": "قوس",
+    "answer": "سهم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "dd798215-84a4-40e6-9ba5-822e0b294bfa": {
+    "word": "سقم",
+    "hint": "ضجر أو خاب أمله",
+    "answer": "سأم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a49ea34f-4bb3-4150-af3b-cbcd837a3a1e": {
+    "word": "عمل",
+    "hint": "خراب",
+    "answer": "عطل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9b190da6-9781-479c-b05f-f4b4025d0756": {
+    "word": "فأر",
+    "hint": "اعتزاز",
+    "answer": "فخر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6c4f054b-8ff1-43ef-b7c8-aa8796e92d73": {
+    "word": "لخم",
+    "hint": "رفيع المستوى",
+    "answer": "فخم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "249b8d00-c485-4892-94e7-a9930aa92900": {
+    "word": "سهب",
+    "hint": "معدن ثمين",
+    "answer": "ذهب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a8a6c126-7b3d-467c-9fd0-eea06e9cd186": {
+    "word": "شهر",
+    "hint": "مذنب",
+    "answer": "شهب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bf1248f0-6f32-4a33-bea0-c104cf9c5a32": {
+    "word": "سبل",
+    "hint": "اليسر",
+    "answer": "سهل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3f2fefe8-c0fe-4998-b520-8f5ab1dfe165": {
+    "word": "بخت",
+    "hint": "سفينة",
+    "answer": "يخت",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "43f3dd86-aca9-4473-96df-defd4764f77c": {
+    "word": "عيل",
+    "hint": "حيوان",
+    "answer": "فيل، أيل، خيل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "63fb7a1f-ab7c-431c-84d5-f68e8599de6d": {
+    "word": "نحل",
+    "hint": "حشرة",
+    "answer": "نمل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8a3eb5fd-3ead-455d-97d0-730742ca0fa3": {
+    "word": "كدم",
+    "hint": "حادث",
+    "answer": "صدم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "34b467f3-73af-4b9a-9fcf-6469032ef8d7": {
+    "word": "ندع",
+    "hint": "قطرات الماء",
+    "answer": "ندى",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "83ed6c85-0484-4823-8370-4e633a41514b": {
+    "word": "نفي",
+    "hint": "صافٍ",
+    "answer": "نقي",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "78672538-2f43-4d3b-969b-ed65d82d4a25": {
+    "word": "بقي",
+    "hint": "خاشع لربه",
+    "answer": "تقي",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "433ecbd5-1925-4967-8e1f-9dff27fc951b": {
+    "word": "فقط",
+    "hint": "وقع",
+    "answer": "سقط",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9e8b826a-0b69-4f1e-88d0-3c734a277a24": {
+    "word": "سقم",
+    "hint": "أعلى البيت",
+    "answer": "سقف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f429499f-6940-4bad-8ea9-1c9a4e5abcb9": {
+    "word": "عيط",
+    "hint": "إبرة",
+    "answer": "خيط",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "25155e47-0bac-49a7-ad62-3fc2b16fc5a1": {
+    "word": "خيب",
+    "hint": "طيب",
+    "answer": "خير",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "460cd48b-4db9-4759-8081-0be6ea4a903c": {
+    "word": "خنط",
+    "hint": "مزج",
+    "answer": "خلط",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "603efeab-6d15-424a-b34b-70a9f68697d0": {
+    "word": "قمط",
+    "hint": "حيوانات أليفة",
+    "answer": "قطط",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "072184ec-2df4-4be8-9b34-f60e8a7c56f7": {
+    "word": "قطم",
+    "hint": "خط يمر بالمركز",
+    "answer": "قطر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3b762acc-bd83-4f8a-8026-cf981773ae92": {
+    "word": "قطف",
+    "hint": "طرف الكرة الأرضية",
+    "answer": "قطب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5440c61f-1dc3-496b-9356-6704af66028d": {
+    "word": "قبر",
+    "hint": "منزل الملك",
+    "answer": "قصر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "dd09358c-9e56-410d-befe-da8ef9fe5b6e": {
+    "word": "قمر",
+    "hint": "متسخ",
+    "answer": "قذر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5f6fc35a-eae0-47d7-8834-a76bc4eb5088": {
+    "word": "محل",
+    "hint": "يزين العين",
+    "answer": "كحل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "72048d7e-a644-4366-9843-08ecf94e22e7": {
+    "word": "بحل",
+    "hint": "كوكب",
+    "answer": "زحل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b34bc775-22e9-481c-af11-b5ef6c13c075": {
+    "word": "ورش",
+    "hint": "كائن مخيف",
+    "answer": "وحش",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "caa8f6e9-add6-4e2a-9aa7-5bc962ef67ca": {
+    "word": "وحم",
+    "hint": "خيال",
+    "answer": "وهم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "71845302-852c-42b7-bdc4-907f9212baf5": {
+    "word": "خصر",
+    "hint": "عين",
+    "answer": "بصر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8c442fe2-0c08-4bc6-a80c-dfd42f1d7cad": {
+    "word": "وعي",
+    "hint": "التزام بالعهد",
+    "answer": "وعد",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2e544391-ea0b-4a35-b53d-513894013b6e": {
+    "word": "أسد",
+    "hint": "حبس",
+    "answer": "أسر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "db5cc795-5647-459a-bd73-7d39ff1002d6": {
+    "word": "جير",
+    "hint": "يُعبر عليه",
+    "answer": "جسر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "010bfb8f-fe00-4cd5-a184-130453762570": {
+    "word": "صقر",
+    "hint": "حالة اقتصادية",
+    "answer": "فقر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ead5d804-5604-4f34-a193-9242f34e737d": {
+    "word": "طار",
+    "hint": "منزل",
+    "answer": "دار",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "cef4ec5f-0a5f-43dd-b63e-a86fc9cbece4": {
+    "word": "قرم",
+    "hint": "مبادئ",
+    "answer": "قيم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ef00bf54-93e4-4c3f-9abc-e1203a2534af": {
+    "word": "حرم",
+    "hint": "سرطان",
+    "answer": "ورم",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4f2cde4a-6816-4620-b5a7-9f038a1d5cd9": {
+    "word": "حرث",
+    "hint": "نار",
+    "answer": "حرق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3c199bb4-6dc1-4c88-9ea1-6228af86ec64": {
+    "word": "حمر",
+    "hint": "سنوات الحياة",
+    "answer": "عمر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2182c509-60ad-4b06-975a-73a5ada7d709": {
+    "word": "همر",
+    "hint": "إفطار الصائم",
+    "answer": "تمر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5ae63a2e-e375-40d4-9eb0-4d2d634fcf32": {
+    "word": "أمر",
+    "hint": "بقايا نار",
+    "answer": "جمر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ab5adefc-8786-40ef-9a77-80cef3c44a0d": {
+    "word": "سعر",
+    "hint": "حلو",
+    "answer": "سكر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b4caa38b-a61e-468b-958f-d6b4b93179a8": {
+    "word": "قطع",
+    "hint": "جمع الثمار",
+    "answer": "قطف",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a92d923e-fb96-492d-81dd-78956edb4227": {
+    "word": "طلق",
+    "hint": "إزالة الشعر",
+    "answer": "حلق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d5ff9ee1-c4fd-4eba-bd85-fadda41ff83a": {
+    "word": "درج",
+    "hint": "البناء المرتفع",
+    "answer": "برج",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c46942e7-cf7a-43b4-ba9f-28eeeb46a1b5": {
+    "word": "درس",
+    "hint": "رنين",
+    "answer": "جرس",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bf4bd0a8-a8ba-40d8-9405-1ba573ae1254": {
+    "word": "خرب",
+    "hint": "قتال",
+    "answer": "حرب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e5a5ea01-baae-4cb5-9355-abf88f5b6a02": {
+    "word": "مرض",
+    "hint": "الهدف والقصد",
+    "answer": "غرض",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "56a64b85-3495-4479-879d-215c854fd09a": {
+    "word": "أرض",
+    "hint": "داء",
+    "answer": "مرض",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1bbb1b89-9156-4e83-8dfb-559336f5aa8b": {
+    "word": "محض",
+    "hint": "إزالة الأثر",
+    "answer": "محى",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "97e42b38-3521-43c4-9d55-52a8993d0402": {
+    "word": "كوب",
+    "hint": "مادة بناء",
+    "answer": "طوب",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bb317150-e213-42cb-82d8-e095809414b7": {
+    "word": "مار",
+    "hint": "ساخن",
+    "answer": "حار",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4c668958-397f-4722-b66d-79fcf1f6fc5f": {
+    "word": "عمق",
+    "hint": "قاطع البر",
+    "answer": "عاق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fbe5cfc8-37dd-4fc7-904c-8a5c8c3d3f36": {
+    "word": "سبق",
+    "hint": "أدوات الطعام",
+    "answer": "طبق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0218a373-f4a3-4a32-bbda-90abdab6929b": {
+    "word": "عمق",
+    "hint": "أثر العطر",
+    "answer": "عبق",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c9359ff6-2650-461e-b360-9c2d99065722": {
+    "word": "عجل",
+    "hint": "تفكير",
+    "answer": "عقل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "aa3f508e-d41b-48c1-a82b-09259de0c845": {
+    "word": "عقر",
+    "hint": "حيوان",
+    "answer": "بقر",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "489c2271-c47f-4012-baee-7a13210c5cad": {
+    "word": "ثقل",
+    "hint": "أرض زراعية",
+    "answer": "حقل",
+    "difficulty": "easy",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "72394925-e97f-4b61-a9c3-bf91ceed385d": {
+    "word": "عام",
+    "hint": "قوة نية",
+    "answer": "عزم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ce571db7-8b3c-48c7-b1a9-48087a04a8dc": {
+    "word": "أمس",
+    "hint": "نجم",
+    "answer": "شمس",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a99ed50e-b6a2-4578-87fb-ebb6c231ff67": {
+    "word": "أرز",
+    "hint": "حصاد، استئصال",
+    "answer": "جرز",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c4078652-e4e5-4dbe-bc2e-dd2ea0f7ec4e": {
+    "word": "حسد",
+    "hint": "ملك",
+    "answer": "أسد",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f18b779c-bf9d-438e-be6c-155330334d93": {
+    "word": "تعب",
+    "hint": "مرح",
+    "answer": "لعب",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9aa20249-2e6b-4f2b-9553-07b7f973197a": {
+    "word": "زحف",
+    "hint": "أثر تاريخي",
+    "answer": "تحف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ee939762-c612-4408-82de-51c78b842096": {
+    "word": "كأس",
+    "hint": "نصل",
+    "answer": "فأس",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "67b725aa-29de-40bc-993d-1d9aa5bcfa04": {
+    "word": "حبر",
+    "hint": "قاس",
+    "answer": "حجر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "26f9c2cd-08a1-433c-8b57-a65d366ccc49": {
+    "word": "غسل",
+    "hint": "خلية",
+    "answer": "عسل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bc893361-2f92-40e5-829a-947ff5a3d7e4": {
+    "word": "درج",
+    "hint": "وسيلة نبات",
+    "answer": "سرج",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "dd6e6ae8-4ad8-4d05-a643-c400bdbd47e9": {
+    "word": "حرف",
+    "hint": "تهيئة التربة",
+    "answer": "حرث",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c352ff8a-22c4-4603-8a8a-08a0f4061cdc": {
+    "word": "علم",
+    "hint": "ارادة",
+    "answer": "عزم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a5545758-0779-42d9-8b51-ae285134c3f8": {
+    "word": "حكم",
+    "hint": "رؤية",
+    "answer": "حلم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8547eb93-8839-44dc-818d-c668be536e17": {
+    "word": "ضبط",
+    "hint": "قوة",
+    "answer": "ضغط",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ecec7fdb-936c-4f6c-94e7-63d65df3e586": {
+    "word": "نهر",
+    "hint": "حركة",
+    "answer": "نهض",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a8415d44-1a10-4f88-acdd-9cfc816b312a": {
+    "word": "ليل",
+    "hint": "فروسية",
+    "answer": "خيل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1ff4dddc-1ce1-431a-9574-d36c0835a86c": {
+    "word": "شرق",
+    "hint": "مستندات",
+    "answer": "ورق",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "488853fa-91fb-4c6a-a88b-9a0b128540e3": {
+    "word": "قدم",
+    "hint": "جزء",
+    "answer": "قسم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bce0aba8-a6bc-403d-9f9d-c61413d4d71f": {
+    "word": "فرح",
+    "hint": "امتداد، تابع",
+    "answer": "فرع",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bc55c1f2-3c51-487b-916c-71d8c75d7cb8": {
+    "word": "حوت",
+    "hint": "دوي",
+    "answer": "صوت",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "986b0bb9-79da-4a6a-bf80-7878f9fd90ab": {
+    "word": "لون",
+    "hint": "الوجود",
+    "answer": "كون",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ca02ae39-8632-46e9-927e-285ecba43442": {
+    "word": "اذن",
+    "hint": "نسل",
+    "answer": "ابن",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "aeec7cbd-6282-46ae-b556-bfefd3d53bf6": {
+    "word": "ملف",
+    "hint": "قائد، رئيس",
+    "answer": "ملك",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e2cbc0b4-2a38-4b2e-8242-51b411bb1732": {
+    "word": "نحن",
+    "hint": "صوب",
+    "answer": "نحو",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4d38cb81-bf86-4d2d-a191-6bfce34b31b2": {
+    "word": "طول",
+    "hint": "احاطة",
+    "answer": "طوق",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "df72f5ea-5a50-4f0a-a7b7-3e222a215229": {
+    "word": "جدر",
+    "hint": "ارض بحرية",
+    "answer": "جزر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "128c1957-cace-4359-9fc9-b6c01db4ecf4": {
+    "word": "نور",
+    "hint": "مدينة جدار",
+    "answer": "سور",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "54be4bef-74eb-471b-af4f-3b4c27fb3ea9": {
+    "word": "نار",
+    "hint": "مكان للاهل",
+    "answer": "دار",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e9b88724-d7ff-43fe-ac58-a7cb21e04d09": {
+    "word": "عمل",
+    "hint": "شديد الحقد",
+    "answer": "جمل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "69abe121-c5d5-46b3-ba51-c09217950ee3": {
+    "word": "بدر",
+    "hint": "مصير",
+    "answer": "قدر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "88794463-2cce-4dfd-8810-b7cd1d087da3": {
+    "word": "عقل",
+    "hint": "مولود البقر",
+    "answer": "عجل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ce91fa6f-5f69-48bd-9f9a-6137e19f3f08": {
+    "word": "غرف",
+    "hint": "اختناق",
+    "answer": "غرق",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c5feb58a-bfdb-4e3f-b39d-7fea4550cf6d": {
+    "word": "شعر",
+    "hint": "امتنان",
+    "answer": "شكر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a37e5323-9b8a-41cb-84aa-e8be3bf0a8dc": {
+    "word": "ارز",
+    "hint": "حلي",
+    "answer": "خرز",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "486bb417-895e-4b8f-b455-484a18a38d26": {
+    "word": "عمل",
+    "hint": "صغير الضأن",
+    "answer": "حمل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1d361984-d493-49ac-8a43-e2bbbd2b6bb8": {
+    "word": "عثر",
+    "hint": "ذريعة",
+    "answer": "عذر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bd7b809d-d8d2-4a29-9aef-61b47999e809": {
+    "word": "برد",
+    "hint": "متسلق",
+    "answer": "قرد",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a2459872-8758-4f66-973f-f5476759f24a": {
+    "word": "هين",
+    "hint": "المطر",
+    "answer": "هتن",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5bb366e4-a3a3-4fe2-bad8-3659d3328b7a": {
+    "word": "قطع",
+    "hint": "الحضيض",
+    "answer": "قاع",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "211965aa-c429-4146-b615-a3ff8b8b37e9": {
+    "word": "سفر",
+    "hint": "اراقة الدم",
+    "answer": "سفك",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c42adec9-ed2f-417e-8401-fa4f86b852f0": {
+    "word": "حرس",
+    "hint": "منع عنه",
+    "answer": "حرم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5bf9a2e1-d4e3-479f-baa7-d2ff36275b42": {
+    "word": "صيف",
+    "hint": "هالة",
+    "answer": "طيف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4ce96df5-8165-4c28-a292-82682c6d7b00": {
+    "word": "بسط",
+    "hint": "مال مقسم",
+    "answer": "قسط",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d94bfa35-d885-4d91-acab-6ab978d993d2": {
+    "word": "ذهب",
+    "hint": "خاف",
+    "answer": "رهب",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "cf0cafff-ccc9-4d97-87c1-d25c2072ad39": {
+    "word": "ورم",
+    "hint": "ترك علامة",
+    "answer": "وسم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c688b1ba-80c5-45d3-aa9c-f3bfa26d1f67": {
+    "word": "كتب",
+    "hint": "منع البوح",
+    "answer": "كتم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a5ed6dc9-1fa6-443f-b068-5711047b142c": {
+    "word": "حلم",
+    "hint": "مكان مقدس",
+    "answer": "حرم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c9b2492c-d580-45ab-aa02-8216d489363a": {
+    "word": "حجم",
+    "hint": "رمي",
+    "answer": "رجم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5a3db5d9-2a94-4d62-8799-396304bb181d": {
+    "word": "قمر",
+    "hint": "جدران فخمة",
+    "answer": "قصر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0930b766-7220-43b2-a08c-feb3c28aa512": {
+    "word": "جبر",
+    "hint": "ما ينقل",
+    "answer": "خبر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c6651f61-d80a-48f2-8e52-bbcbe742692b": {
+    "word": "حرس",
+    "hint": "حرية موقوفة",
+    "answer": "حبس",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "971e4996-f7cd-4268-9ed1-6c248dda3b9e": {
+    "word": "فحم",
+    "hint": "صلة الاقارب",
+    "answer": "رحم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "50d11f9e-af75-4f5f-883b-ca762c75a9a3": {
+    "word": "عفن",
+    "hint": "خباز",
+    "answer": "عجن",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "30ce27a4-8270-48c0-81ba-81482791a5f4": {
+    "word": "قسط",
+    "hint": "يأس",
+    "answer": "قنط",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1d33496c-90f8-49bf-a5ba-e9e5240db709": {
+    "word": "عدل",
+    "hint": "حديث مشد",
+    "answer": "جدل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "da888e0c-5a3c-4bc7-81d3-813c21a97bcb": {
+    "word": "حلم",
+    "hint": "قطع الامر",
+    "answer": "حسم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "369b0bf2-6243-4ce6-870d-f6a169e415a6": {
+    "word": "سلب",
+    "hint": "دين",
+    "answer": "سلف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9bf25258-452c-4d2c-8229-a0770b03efa4": {
+    "word": "خبز",
+    "hint": "للتطريز والزينة",
+    "answer": "خرز",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a0622c72-11c7-4015-928f-a4074c080b5f": {
+    "word": "شعر",
+    "hint": "مكان خلو",
+    "answer": "شغر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3f0ef8c5-78f8-4e33-89ad-23ae9072d3a8": {
+    "word": "امل",
+    "hint": "ذهب وغاب",
+    "answer": "افل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "415776a3-2b96-4d8d-8f0a-845108168fbb": {
+    "word": "اكل",
+    "hint": "ضاع الطريق",
+    "answer": "اضل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f474e32c-94d1-48ac-b19a-c73393150116": {
+    "word": "نظر",
+    "hint": "كتب الشعر",
+    "answer": "نظم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "49c06f41-bc7a-4ace-b87d-537e31219f51": {
+    "word": "حجب",
+    "hint": "شهر",
+    "answer": "رجب",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1730a810-dd29-4ee6-9abd-804efe6d3e50": {
+    "word": "سفح",
+    "hint": "التنقل والسياحة",
+    "answer": "سفر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "adc2af65-5703-4ec0-8a1a-394386cdc60c": {
+    "word": "غلق",
+    "hint": "تشبث بشيء",
+    "answer": "علق",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "89147a59-1bf5-4ffb-aea6-4cf53c00dc71": {
+    "word": "جلس",
+    "hint": "قسوة الطبع",
+    "answer": "جلف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ff7e1bf4-7cf6-4b1d-a13f-ecf6317c5a6f": {
+    "word": "عرف",
+    "hint": "الاخذ باليد",
+    "answer": "غرف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "14f89b5a-6fd7-4af0-9e16-2bfcd226fd93": {
+    "word": "نسي",
+    "hint": "خاط وحاك",
+    "answer": "نسج",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "17856d9b-c957-4e0b-a5da-be89b1fd3068": {
+    "word": "رمى",
+    "hint": "المسؤولية والعناية",
+    "answer": "رعى",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1ff30212-e1db-4261-b69c-83cca8198ac1": {
+    "word": "نسج",
+    "hint": "تدوين الكتاب",
+    "answer": "نسخ",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e8429450-0358-46d2-8d0a-895ce1cf656b": {
+    "word": "خفا",
+    "hint": "نقص الشيء",
+    "answer": "خفض",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a3f00de8-a713-41c7-92c2-0998aeddffb9": {
+    "word": "رحى",
+    "hint": "مسح الشيء",
+    "answer": "محي",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "78d2ea26-f421-487c-a55f-c1b827c037fa": {
+    "word": "كسب",
+    "hint": "يعد الشيء",
+    "answer": "حسب",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "15a11d4a-53a3-40f2-861f-28e6e9abd1fa": {
+    "word": "صرف",
+    "hint": "رفعة قدر",
+    "answer": "شرف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fd816ffc-9404-46b9-b97c-65d9edee3bfc": {
+    "word": "رشق",
+    "hint": "نظر اليه",
+    "answer": "رمق",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b624c8fa-ea5d-4018-a578-3929f9deed3e": {
+    "word": "قشط",
+    "hint": "نزع الشيء",
+    "answer": "كشط",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "29bcda5f-e68d-4d65-992c-de06fb899777": {
+    "word": "صعك",
+    "hint": "صدمة قوية",
+    "answer": "صعق",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0e2fb2d7-8cfa-45f4-b6c2-5020e59498b7": {
+    "word": "نهج",
+    "hint": "تعب الجسد",
+    "answer": "نهك",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2ee0cb74-732b-44da-8126-22f65eacb860": {
+    "word": "وشج",
+    "hint": "دخل",
+    "answer": "ولج",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6c69acd6-5bd3-40a7-be17-f7e397f0b7ed": {
+    "word": "كتف",
+    "hint": "صاح عاليا",
+    "answer": "هتف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "46570393-ca1c-43af-addf-d9b90bba3d6e": {
+    "word": "لان",
+    "hint": "احتمى ولجأ",
+    "answer": "لاذ",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "16f91fc4-8c85-454b-9de5-750372359294": {
+    "word": "ندى",
+    "hint": "غناء الطائر",
+    "answer": "شدى",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "13957036-7c16-43d1-8c63-f38acf93e3b7": {
+    "word": "نشر",
+    "hint": "دق الباب",
+    "answer": "نقر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bcf8bc5c-896b-4a3d-be84-ddb84fa215d2": {
+    "word": "غند",
+    "hint": "بيت السيف",
+    "answer": "غمد",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4f302d9a-a1c2-42e5-a825-e39511786621": {
+    "word": "سقي",
+    "hint": "نزل او وقع",
+    "answer": "سقط",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9ec17f61-fd8a-48a8-afb5-c684bb9ebab9": {
+    "word": "نحر",
+    "hint": "مخبأ",
+    "answer": "جحر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "7b683af7-b496-4563-ba2a-128cecf45b3c": {
+    "word": "جبل",
+    "hint": "طرق",
+    "answer": "سبل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c028dd4f-f276-4c7b-bb43-3c49fdb78a88": {
+    "word": "دار",
+    "hint": "زمن",
+    "answer": "دهر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6117623c-c89d-4d19-abc3-3be4101f8ee0": {
+    "word": "حوت",
+    "hint": "غذاء",
+    "answer": "قوت",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ed280c6a-4842-4a44-895a-864b404fbe9e": {
+    "word": "اخت",
+    "hint": "قارب",
+    "answer": "يخت",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2136d111-d860-482e-99b8-12757d85b64c": {
+    "word": "بتر",
+    "hint": "غطاء",
+    "answer": "ستر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "58479d6f-c924-481d-8dc1-4fa0639700d5": {
+    "word": "جبر",
+    "hint": "وصل ضفتين",
+    "answer": "جسر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "7962fbe0-2f7f-4cda-8297-20f746068b25": {
+    "word": "عبد",
+    "hint": "صوت شرقي",
+    "answer": "عود",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3accbf1f-cd63-4fec-bbb2-9796e4d94c93": {
+    "word": "كرم",
+    "hint": "مصيبة",
+    "answer": "كرب",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bb2e9247-642d-420a-9355-5c41f08e8a3e": {
+    "word": "نسي",
+    "hint": "عبادة",
+    "answer": "نسك",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "54f926bf-7024-4cf7-a9cf-a62ce43d413d": {
+    "word": "شجر",
+    "hint": "مقابل التعب",
+    "answer": "أجر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b0e7a2c2-508e-43ce-8085-77ef90b4d6b2": {
+    "word": "بخل",
+    "hint": "دموع",
+    "answer": "بصل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "33501daa-26ad-46f9-b8f7-ec3216fd339f": {
+    "word": "نمل",
+    "hint": "تنسيق وتحسين",
+    "answer": "نمق",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3ffd211e-c32a-4527-8434-1d053f20d359": {
+    "word": "ندف",
+    "hint": "قل وجوده",
+    "answer": "ندر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d29e4cf1-b51f-44ad-9597-5abb7dd9306a": {
+    "word": "بقي",
+    "hint": "العلو والارتفاع",
+    "answer": "رقي",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "af15ad2a-1015-4416-9f70-44c49e2683a5": {
+    "word": "نقي",
+    "hint": "عالم بالدين",
+    "answer": "فقي",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "aba62935-fc19-4dc0-994a-04a87f179631": {
+    "word": "بقي",
+    "hint": "الأرتواء",
+    "answer": "سقي",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3ef841c5-89a8-4af7-9489-569dd9ae40cd": {
+    "word": "احل",
+    "hint": "ارض لزجة",
+    "answer": "وحل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "cec51832-7ea8-43b3-8970-33a76661eef6": {
+    "word": "محش",
+    "hint": "صغير الحمار",
+    "answer": "جحش",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3f6972a7-730d-4fe0-95ae-7117d33f95f6": {
+    "word": "جحر",
+    "hint": "انكر الحق",
+    "answer": "جحد",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "88cd0e96-f4fc-48dc-bd7c-f590933dde41": {
+    "word": "مهل",
+    "hint": "شيخوخة",
+    "answer": "كهل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "17d9cd91-be5d-4ab6-a90a-b2cc6cb5bf2f": {
+    "word": "زحم",
+    "hint": "القوة الدافعة",
+    "answer": "زخم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "12932e2c-96e9-410d-9d91-77a26a7b7a94": {
+    "word": "يحط",
+    "hint": "التحريض",
+    "answer": "يحث",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "7664607a-3a8f-40a7-a76a-ba12aa513154": {
+    "word": "محط",
+    "hint": "نقص الماء والغذاء",
+    "answer": "قحط",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "59e7477a-6540-45d3-8e8b-abf88ed07d9a": {
+    "word": "ورد",
+    "hint": "مجموعة قادمة",
+    "answer": "وفد",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "cd32df07-903d-4e3f-83fc-643d0a8a86c0": {
+    "word": "ليث",
+    "hint": "هدية السماء",
+    "answer": "غيث",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ce357d7c-27a7-4184-a7a7-07fb93e96e6b": {
+    "word": "نمر",
+    "hint": "شراب",
+    "answer": "خمر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0046b54a-3140-41b3-a339-3a59267aea04": {
+    "word": "قبل",
+    "hint": "يوفر الامان",
+    "answer": "قفل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b40c5db0-1ce2-4551-be96-788bd7ed6bed": {
+    "word": "غفل",
+    "hint": "العفو",
+    "answer": "غفر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "663063a0-c47e-49be-b72d-3ff1c1782002": {
+    "word": "قاع",
+    "hint": "مكيال للوزن",
+    "answer": "صاع",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5fc15d48-d34d-4ef4-a042-4c6a5e612a34": {
+    "word": "فسر",
+    "hint": "صعوبة",
+    "answer": "عسر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0a0ff017-984f-4b65-9d72-61d0c2f0784e": {
+    "word": "جهر",
+    "hint": "القرابة بالزواج",
+    "answer": "صهر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9d6cd51a-3fdc-45e4-b5e6-e404e36e238e": {
+    "word": "خيم",
+    "hint": "غير معالج",
+    "answer": "خام",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f3f6b000-f9e5-4c4a-9592-32fa421e1c86": {
+    "word": "عرق",
+    "hint": "طور الجنين",
+    "answer": "علق",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "819bcef5-f9ac-4948-9b68-d1eb1fc445e7": {
+    "word": "درب",
+    "hint": "كنز الكلم",
+    "answer": "درر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1aece369-31aa-4f2a-b0ee-2eb51ee646ff": {
+    "word": "خرج",
+    "hint": "حصان",
+    "answer": "سرج",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "50372c63-0062-4a5f-a027-78337b2bd496": {
+    "word": "ضرب",
+    "hint": "جماعة في الجو",
+    "answer": "سرب",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "7454fe13-bb69-48fd-bed9-293e8172d3dc": {
+    "word": "سوق",
+    "hint": "أداة تأديب",
+    "answer": "سوط",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c78691c0-f8c0-42a7-b1c3-fe6ec33f3a71": {
+    "word": "سوق",
+    "hint": "بناء يحيط",
+    "answer": "سور",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5d2cc540-2785-464d-8db9-b25ade780d4e": {
+    "word": "حوت",
+    "hint": "آخر النفس",
+    "answer": "موت",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d3481054-16b3-42d9-b15a-0eb877c67581": {
+    "word": "صدر",
+    "hint": "أثر الموج",
+    "answer": "صدف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "874c8303-8dd1-432f-8385-a5758656275b": {
+    "word": "نغم",
+    "hint": "نبضة ألم",
+    "answer": "نغز",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "da0ef8f0-66a3-4b13-8b87-0cfefc062e67": {
+    "word": "لغو",
+    "hint": "فخ",
+    "answer": "لغم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "7a1ac152-7b2a-49b8-a9a5-7fa37ac226af": {
+    "word": "عمل",
+    "hint": "مدة البقاء",
+    "answer": "عمر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c072ff26-6e81-4cd5-ac7f-fe4faeb0a61e": {
+    "word": "نور",
+    "hint": "كلام باطل",
+    "answer": "زور",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "aef70df6-5725-408e-85a5-af22e00b68ad": {
+    "word": "لحم",
+    "hint": "أمر حتمي",
+    "answer": "لزم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3df64036-3659-4710-9a98-07d681a9a57c": {
+    "word": "لمس",
+    "hint": "اختلاط الأمر",
+    "answer": "لبس",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "572bfcc8-cbc8-4d9b-ba9b-4401a108052e": {
+    "word": "سبب",
+    "hint": "سير جماعة",
+    "answer": "سرب",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "7cb7abcf-09c5-4837-be48-1855b2927d84": {
+    "word": "سعو",
+    "hint": "ذهاب الانتباه",
+    "answer": "سهو",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c7b6d0c8-2045-4db2-93f1-e2a276c103d0": {
+    "word": "حوت",
+    "hint": "حاجة يومية",
+    "answer": "قوت",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0348305c-0954-4d0c-8ef6-c12439f15bf4": {
+    "word": "نوح",
+    "hint": "جوهر الإنسان",
+    "answer": "روح",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f440f9e2-84dc-4140-9b4a-3d6e09661692": {
+    "word": "بني",
+    "hint": "حسن ظاهر",
+    "answer": "بهي",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8529c82e-040d-4020-84b1-923e0e80b8ab": {
+    "word": "وهم",
+    "hint": "ضعف وفتور",
+    "answer": "وهن",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e701cc13-0dd8-4599-a744-b7786c33a8d0": {
+    "word": "نسب",
+    "hint": "ذرية",
+    "answer": "نسل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1a4be2ed-fb44-44c4-a421-4c1c9da23cc1": {
+    "word": "باب",
+    "hint": "تجارة",
+    "answer": "باع",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "74ffaf6b-7d43-4c0a-a662-29d38c0cafe4": {
+    "word": "دلع",
+    "hint": "بضاعة",
+    "answer": "سلع",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "baef4def-d463-486d-af9c-a4e73748a280": {
+    "word": "عرض",
+    "hint": "صلاة",
+    "answer": "فرض",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "515591e7-cea9-4de7-ae8f-638783e76a4c": {
+    "word": "دهر",
+    "hint": "جسم",
+    "answer": "ظهر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0c3db6cb-bf59-4b65-a19a-810513b56861": {
+    "word": "ثبت",
+    "hint": "نمو",
+    "answer": "نبت",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f6e7eeaf-ed93-4a3b-80b9-a230d24c7bb8": {
+    "word": "هدم",
+    "hint": "دفن",
+    "answer": "ردم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3c472b8b-9927-45cc-a96c-c85dfaf88713": {
+    "word": "دهن",
+    "hint": "تفكير",
+    "answer": "ذهن",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c6d83e64-39a1-432b-bea9-254cf8669d03": {
+    "word": "شحم",
+    "hint": "اشتعال",
+    "answer": "فحم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "222cedf6-8dc4-4aa0-8c03-dda8e643ed33": {
+    "word": "حجر",
+    "hint": "فراق",
+    "answer": "هجر",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "40af1e58-83cc-4a52-82f9-9735b7476300": {
+    "word": "رعد",
+    "hint": "التزام",
+    "answer": "وعد",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4fce1986-d351-4ddb-b999-09b3d968b585": {
+    "word": "وعد",
+    "hint": "مسافة",
+    "answer": "بعد",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "459f3b3b-d73d-4b62-8b8a-9b4c6a0c4fd7": {
+    "word": "برق",
+    "hint": "طباعة",
+    "answer": "ورق",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "68f8d830-3948-4c94-a607-160a9e026d40": {
+    "word": "دفن",
+    "hint": "تلف، فساد",
+    "answer": "عفن",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1ba1493a-cc2a-44c9-b26c-7b4ccf0337c2": {
+    "word": "قصب",
+    "hint": "احتيال",
+    "answer": "نصب",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b975dc27-a27a-491a-a03d-1ffa1591a5ff": {
+    "word": "نسل",
+    "hint": "نحل",
+    "answer": "عسل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "aa245228-b83a-4603-b6e8-3340ad139234": {
+    "word": "عبس",
+    "hint": "زي",
+    "answer": "لبس",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5e8c3ef8-6547-45f6-91e6-d953bde69240": {
+    "word": "جفن",
+    "hint": "نتن",
+    "answer": "عفن",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "26d1604b-d8f5-4752-9b45-94fe4c42e364": {
+    "word": "عفن",
+    "hint": "جثة",
+    "answer": "كفن",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3848ffe9-c96c-441f-922b-8e24301bad5f": {
+    "word": "عنف",
+    "hint": "ترتيب",
+    "answer": "صنف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "eb21da2d-9f12-4482-b490-1e6ba4f66b9a": {
+    "word": "صرف",
+    "hint": "كبير السن",
+    "answer": "خرف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "db61647c-0224-4062-95fa-f28628e58dfc": {
+    "word": "خلف",
+    "hint": "قسم",
+    "answer": "حلف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e95c5d74-6bb0-4ec4-9fb4-a94a3c32e3f7": {
+    "word": "حلق",
+    "hint": "سطح أملس",
+    "answer": "زلق",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ecfcae6b-b7f4-4513-bcb7-27d6e41a37e9": {
+    "word": "زحف",
+    "hint": "معرض",
+    "answer": "تحف",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ece0530a-09ab-433c-ab18-1bd2d56a7bf9": {
+    "word": "قلب",
+    "hint": "سوريا",
+    "answer": "حلب",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fc6d1d64-2cfd-4e45-b5d4-a9fbe5c78cd1": {
+    "word": "عجل",
+    "hint": "حياء",
+    "answer": "خجل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "86279475-f2f6-45d6-8d3e-4c9c9f1f1c7f": {
+    "word": "دجل",
+    "hint": "شخص",
+    "answer": "رجل",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a4437fdd-32d5-4abb-a842-3b35fb3c9471": {
+    "word": "وجد",
+    "hint": "جمع المتفرق",
+    "answer": "وحد",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1a03ea79-1ee5-4913-b7f2-8cd79712b818": {
+    "word": "ورم",
+    "hint": "شدة الشهوة",
+    "answer": "وحم",
+    "difficulty": "mid",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "65175e47-7f8f-4179-9318-86b78646c46a": {
+    "word": "وزن",
+    "hint": "انكسار",
+    "answer": "حزن",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d3860ca0-089b-4c1e-9761-c5a956dbb8e3": {
+    "word": "ماء",
+    "hint": "حالة صحية",
+    "answer": "داء",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a4790bdc-e5dc-4350-9449-d397ee63bac7": {
+    "word": "رمح",
+    "hint": "علامة مختصرة",
+    "answer": "رمز",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5da8f798-87a9-4aa8-833b-8dbe95d3bdce": {
+    "word": "رمش",
+    "hint": "علامة جمال",
+    "answer": "نمش",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5d848670-638b-4e72-bb6f-2c1382394d3b": {
+    "word": "ضرب",
+    "hint": "مسار عبور",
+    "answer": "درب",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "783fa9e5-46b6-44d8-9acc-c6e1a179fa21": {
+    "word": "زرع",
+    "hint": "دفاع، حماية",
+    "answer": "درع",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "739e6891-1915-456c-b50f-657fa715a4f4": {
+    "word": "سطر",
+    "hint": "ارتفاع",
+    "answer": "سطح",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "45e3bdc5-d380-44f8-a758-a826fd401a5f": {
+    "word": "نجم",
+    "hint": "حركة عدائية",
+    "answer": "هجم",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8658c62c-14f2-4674-a269-583e77f2d2b7": {
+    "word": "عرض",
+    "hint": "الزام",
+    "answer": "فرض",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e7d2bed5-7340-4042-a1f1-f97e8af7a6b5": {
+    "word": "فرص",
+    "hint": "وسيلة تخزين",
+    "answer": "قرص",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2046fafd-00e5-4e25-913d-724746cbedd3": {
+    "word": "حدة",
+    "hint": "صرامة",
+    "answer": "شدة",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4013c5ca-8318-4b28-9a4e-11c9fd675e14": {
+    "word": "جهد",
+    "hint": "الضلال",
+    "answer": "جهل",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "380faf45-af51-403a-b76e-8aa6221a14b8": {
+    "word": "دور",
+    "hint": "حدود جغرافية",
+    "answer": "دول",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5766a2e2-e7ae-4017-9535-5e05106d2916": {
+    "word": "بدر",
+    "hint": "هيكل",
+    "answer": "بدن",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6b10861b-c55a-44ff-b94c-f6554626ae82": {
+    "word": "جسد",
+    "hint": "حصر، فرز",
+    "answer": "جرد",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "375ef0a5-7a41-4f61-94e8-ed69818ac9e7": {
+    "word": "ذقن",
+    "hint": "وعي، ادراك",
+    "answer": "ذهن",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2468676f-a2e6-40c0-af2e-41b61f9f51e0": {
+    "word": "شجر",
+    "hint": "حزن عميق",
+    "answer": "شجن",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "4ac3bcf5-01c4-42e3-97ee-98c538d12ea8": {
+    "word": "غصن",
+    "hint": "قلعة",
+    "answer": "حصن",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "70b3390b-16bd-45ea-be7f-71b31a48cc12": {
+    "word": "ريش",
+    "hint": "خارجة المدينة",
+    "answer": "ريف",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2d8851ac-2f4f-4f37-9dbb-1696dd6aa0c2": {
+    "word": "عمر",
+    "hint": "فقد، ظلام",
+    "answer": "عمى",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fa15be72-6529-4c63-9d46-72757ba6516e": {
+    "word": "حمد",
+    "hint": "غلاف معدني",
+    "answer": "غمد",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b9021196-c590-419a-98b2-6de913bee3fa": {
+    "word": "عشب",
+    "hint": "احساس",
+    "answer": "عصب",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1e96eb60-368a-475b-ab03-054fb0588756": {
+    "word": "صيد",
+    "hint": "مكر، خداع",
+    "answer": "كيد",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "286f2be2-e943-43c3-981d-13d724b4639d": {
+    "word": "عنب",
+    "hint": "مجرى التنفس",
+    "answer": "عنق",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ec3927b0-617e-4f34-9e26-c2a1b9ddd9e2": {
+    "word": "طبع",
+    "hint": "آكل الجيف",
+    "answer": "ضبع",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8441774d-66d2-4a49-87ff-6129720a6bf9": {
+    "word": "كسر",
+    "hint": "ضلال",
+    "answer": "كفر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1697b4f6-1107-4633-a8e0-b47d3191659d": {
+    "word": "رعن",
+    "hint": "اعتمد عليه",
+    "answer": "ركن",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "98d3150e-d1dd-4a29-a14d-56a1a5c430cb": {
+    "word": "ثلج",
+    "hint": "ظفر وفوز",
+    "answer": "فلج",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d748ead2-118f-4874-a3ee-2d7c15c8798a": {
+    "word": "عدل",
+    "hint": "اللوم",
+    "answer": "عذل",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0822da77-fcb3-4c5f-9813-bc829f63b1a8": {
+    "word": "سفر",
+    "hint": "اسفل الجبل",
+    "answer": "سفح",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "616ff258-9aff-4116-bd86-226693b1ba19": {
+    "word": "رفق",
+    "hint": "العون والمنح",
+    "answer": "رفد",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "2b1480eb-2002-421c-982e-b67fc1467e1f": {
+    "word": "رمل",
+    "hint": "الرديء الدنيء",
+    "answer": "رذل",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b6be2d27-87ba-4401-bc90-09242b8bad1d": {
+    "word": "طاع",
+    "hint": "ارض مستوية",
+    "answer": "قاع",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "eaf1674d-ed5d-44e5-82cb-d1d5098eeb28": {
+    "word": "شهد",
+    "hint": "امتناع النوم",
+    "answer": "سهد",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "42b7d4d8-02a5-42a3-8b86-ce60795369b5": {
+    "word": "فرع",
+    "hint": "البعد عن الشبهات",
+    "answer": "ورع",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "dd518247-3245-4f5c-8161-50f78d4569af": {
+    "word": "صبح",
+    "hint": "بناء عال",
+    "answer": "صرح",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "32b21a73-1614-4c90-96ad-b3382c640b1f": {
+    "word": "روى",
+    "hint": "قصد بالنفس",
+    "answer": "نوى",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "06d47a39-0523-4f9f-8f26-47bc1f8ec71e": {
+    "word": "سلم",
+    "hint": "خدش الكمال",
+    "answer": "ثلم",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "8409454c-2d30-4850-8f1b-a815aa8dea1a": {
+    "word": "قمر",
+    "hint": "ماء كثير",
+    "answer": "غمر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bb46ee6b-a383-4a6a-b65e-e2bc1d08985c": {
+    "word": "سلق",
+    "hint": "شق الشيء",
+    "answer": "فلق",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "190a8949-f507-427b-b617-934219a926ff": {
+    "word": "وصف",
+    "hint": "سبيل للمنفعة",
+    "answer": "وقف",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "63ebe7a2-d961-4fd2-9017-b454c28347cc": {
+    "word": "عزف",
+    "hint": "لزوم المسجد",
+    "answer": "عكف",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fba38c70-7f36-4ca1-9dbc-012d1211fbff": {
+    "word": "نفس",
+    "hint": "النفخ بالرقية",
+    "answer": "نفث",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "88f31f66-5d9e-476f-baa0-c408a4b0137b": {
+    "word": "سمك",
+    "hint": "مكانة عالية",
+    "answer": "سمو",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a2fff73f-1f96-4b42-b371-60368508f5c1": {
+    "word": "أول",
+    "hint": "ذروة الشيء",
+    "answer": "أوج",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "aef9afab-0eb1-4694-bf31-d4403c6d8366": {
+    "word": "رصد",
+    "hint": "رفاهية ورخاء",
+    "answer": "رغد",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "fac4beee-5f52-48e2-91ba-e01a883a2304": {
+    "word": "حكم",
+    "hint": "قبضة",
+    "answer": "لكم",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f7e5f413-79e7-4779-971a-7fabe4a7ca41": {
+    "word": "شجر",
+    "hint": "سحب",
+    "answer": "مجر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5c0b1d47-1e3b-41e4-acfe-ebc377da633c": {
+    "word": "حلل",
+    "hint": "خير الارض",
+    "answer": "حقل",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "096e25cd-90f1-4370-addd-7639415d5af0": {
+    "word": "عاق",
+    "hint": "غور",
+    "answer": "عمق",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "62abc23b-df01-40ea-aa05-9b43c0df2ac9": {
+    "word": "بلغ",
+    "hint": "الفجر",
+    "answer": "بزغ",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a4d76f85-184d-45b4-b51d-bb125af6de16": {
+    "word": "بذل",
+    "hint": "ترف مبالغ",
+    "answer": "بذخ",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f4ad63a1-c681-4ff1-8375-24ed0399fc11": {
+    "word": "هجم",
+    "hint": "كبح وسيطر",
+    "answer": "لجم",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "659169e4-5b89-4222-8dac-024140f396cf": {
+    "word": "لقط",
+    "hint": "خليط اصوات",
+    "answer": "لغط",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "616d1a26-6b18-4c1a-b8f9-0e460f587523": {
+    "word": "توت",
+    "hint": "حضور بصورة",
+    "answer": "صوت",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "07a6ce91-9405-4b2e-af3d-f26385d9326a": {
+    "word": "زهو",
+    "hint": "مكان استقبال",
+    "answer": "بهو",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "97607972-1eea-4a72-987d-dff1bb83238f": {
+    "word": "قبر",
+    "hint": "من طرف لطرف",
+    "answer": "قطر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "462d9e99-ffe2-4fc7-9eef-837fca1ccb96": {
+    "word": "كرر",
+    "hint": "ابليس",
+    "answer": "كبر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "245a782f-0c6c-42ae-9555-3d933c008f86": {
+    "word": "نور",
+    "hint": "ضعف وانهيار",
+    "answer": "خور",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "966f6c5f-ed16-40d7-a838-8a0bfe0d3ac4": {
+    "word": "حرب",
+    "hint": "فصحاء اللسان",
+    "answer": "عرب",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "48af9be3-0632-4550-91f1-29a2cd2a1e1e": {
+    "word": "بصل",
+    "hint": "جذور",
+    "answer": "أصل",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "aa08c4c2-4013-4281-ba33-705fac51fe5d": {
+    "word": "شهر",
+    "hint": "ماء",
+    "answer": "نهر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f8dae0eb-65da-43ed-9033-354f4d0e4399": {
+    "word": "أوس",
+    "hint": "سلاح",
+    "answer": "قوس",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b5cffbd7-4f62-40eb-b097-977c7b511eae": {
+    "word": "لبن",
+    "hint": "غذاء المواشي",
+    "answer": "تبن",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "eea53c94-4db1-4868-8790-89da6897002f": {
+    "word": "عسل",
+    "hint": "ميزان متساو",
+    "answer": "عدل",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "58cda665-a696-4e2d-b492-387c63f90087": {
+    "word": "عبس",
+    "hint": "حراس ليليون",
+    "answer": "عسس",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "728a54d9-b94d-4415-b04c-a89b8ce7af65": {
+    "word": "تمر",
+    "hint": "تفرح، تبهج",
+    "answer": "تسر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "82ecec03-28a5-447f-a790-46be824b1712": {
+    "word": "سهر",
+    "hint": "صوت عال",
+    "answer": "جهر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "ad6d03b6-052b-4486-9ea3-84d74a8eb2d2": {
+    "word": "حظر",
+    "hint": "تخمين",
+    "answer": "حزر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "755ee80a-fbe4-4ec1-a5a2-766c95f7b593": {
+    "word": "رزق",
+    "hint": "لمحة",
+    "answer": "رمق",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3bf525fd-8306-4193-a51e-c4f8c1923271": {
+    "word": "نسر",
+    "hint": "ماء جارٍ",
+    "answer": "نهر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "90246889-0a2e-4781-ac5f-47cebd482a74": {
+    "word": "قصر",
+    "hint": "نبات أخضر",
+    "answer": "قصب",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b6920ac1-eb7b-46d3-a19a-d8fc2275d31d": {
+    "word": "فرز",
+    "hint": "مخبز",
+    "answer": "فرن",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9c9b0741-0606-4f4e-9227-272ec07ecaf7": {
+    "word": "لون",
+    "hint": "أداة تعليم",
+    "answer": "لوح",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0fb9e6d9-e138-43a4-9c40-5f8d302dd4e5": {
+    "word": "برص",
+    "hint": "معلم معماري",
+    "answer": "برج",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e87f18ef-8e92-4df5-8378-83b8a55b94f1": {
+    "word": "صخر",
+    "hint": "ضجيج",
+    "answer": "صخب",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "825838cb-22cd-43fd-9fad-0b1c02a62c39": {
+    "word": "عدل",
+    "hint": "حبوب",
+    "answer": "عدس",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "633cff25-a43a-4118-8bf5-b34d2999f728": {
+    "word": "كفن",
+    "hint": "عدم الإيمان",
+    "answer": "كفر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "efd01134-b270-4995-80bd-411dcb176caf": {
+    "word": "عنب",
+    "hint": "قسوة",
+    "answer": "عنف",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a2fcaf1b-f025-4c6c-87e6-8e79630e64df": {
+    "word": "قرص",
+    "hint": "أذن",
+    "answer": "قرط",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "b92b515d-d7e6-4fc8-84fa-da62759db869": {
+    "word": "زحل",
+    "hint": "حركة حيوان",
+    "answer": "زحف",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "bff21668-0051-4f34-8527-31499551afb9": {
+    "word": "تحف",
+    "hint": "موضع",
+    "answer": "تحت",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "749d930c-8225-413a-bc1a-25719e1e0f4d": {
+    "word": "قوت",
+    "hint": "سلاح",
+    "answer": "قوس",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "506940e6-f5b2-4e0f-add1-4092796b707b": {
+    "word": "قوس",
+    "hint": "جماعة",
+    "answer": "قوم",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "a078ea62-9b61-4a52-a37f-830eb1637efc": {
+    "word": "عرب",
+    "hint": "ابراز",
+    "answer": "عرض",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "999346e4-4f34-4eb4-b04c-1d8e1e44143c": {
+    "word": "مرض",
+    "hint": "حساء",
+    "answer": "مرق",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f83568a5-8f4a-4f39-babb-8c1861450a8d": {
+    "word": "مرق",
+    "hint": "سعادة",
+    "answer": "مرح",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "75b4117e-e10d-46a4-8f85-327f7075d4c5": {
+    "word": "عجن",
+    "hint": "سرعة",
+    "answer": "عجل",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "76ca71ec-f501-43c5-8d78-8795f4331030": {
+    "word": "خلل",
+    "hint": "ازالة",
+    "answer": "خلع",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "03d942b3-cf75-4e1e-b5f0-e3829ce0d78e": {
+    "word": "سلع",
+    "hint": "صعود ونزول",
+    "answer": "سلم",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d3315095-8b43-455b-863f-d2f55beccf42": {
+    "word": "سمم",
+    "hint": "دسم",
+    "answer": "سمن",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "23f369a1-5a49-4127-b3b0-b89bc7216554": {
+    "word": "حقن",
+    "hint": "ازهار",
+    "answer": "حقل",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "26aa00c9-4c80-4e4c-9067-bcd178d93ed3": {
+    "word": "سيل",
+    "hint": "اسلحة",
+    "answer": "سيف",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "87e44f3f-df15-4eaa-9f9e-0f5c621ce3f5": {
+    "word": "سلف",
+    "hint": "تجريد",
+    "answer": "سلب",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e94771df-dc8a-49bc-8a33-516b1b2fd994": {
+    "word": "سرب",
+    "hint": "تسلسل الكلام",
+    "answer": "سرد",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "097136b1-2419-4dd8-8c4f-2035d640476c": {
+    "word": "سكن",
+    "hint": "صب الماء",
+    "answer": "سكب",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "86e268f5-267d-421e-8b3b-cc7c0139d854": {
+    "word": "حرس",
+    "hint": "معارك",
+    "answer": "حرب",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "094b2ad2-e322-4918-a887-deeb12385ca5": {
+    "word": "فرض",
+    "hint": "زيارة طبيب",
+    "answer": "مرض",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "f6c804a2-e9f5-4615-9e3b-83a1f0a8b377": {
+    "word": "سقم",
+    "hint": "عرض للبيع",
+    "answer": "سوم",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "53fdd4b0-6a1c-43f8-a6ba-15b2f0e58245": {
+    "word": "سقم",
+    "hint": "انسابت دموعه",
+    "answer": "سجم",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "e2f3a628-d35b-4f8b-84b4-cff2e86de128": {
+    "word": "ندم",
+    "hint": "هم وندم",
+    "answer": "سدم",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1318b2ed-c383-4f1f-b03a-3d5fdae1f575": {
+    "word": "بحر",
+    "hint": "جمع القوم",
+    "answer": "بحش",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "0be8ec5d-42e8-487e-ab4b-272a93a53ac2": {
+    "word": "سعي",
+    "hint": "اعلان وفاة",
+    "answer": "نعي",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d52a3d81-8d26-4846-9a38-973fc739cc74": {
+    "word": "طخز",
+    "hint": "مؤلمة",
+    "answer": "وخز",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d148ec46-7849-48e0-8c88-d5a96356e5bd": {
+    "word": "وفر",
+    "hint": "قيثارة",
+    "answer": "وتر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "c7f9324c-140d-440b-a133-1a557452c529": {
+    "word": "ولد",
+    "hint": "حفر الارض",
+    "answer": "خلد",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "6f5fb5c2-b62d-4368-a4f5-88c7c8ec1fbb": {
+    "word": "وجد",
+    "hint": "التثبيت",
+    "answer": "وتد",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d6d89814-ea82-48c8-bb88-974a1fc5fbc9": {
+    "word": "بتر",
+    "hint": "القمر",
+    "answer": "بدر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "620821da-45f5-4bb9-8d05-a5574029a1c2": {
+    "word": "تمر",
+    "hint": "ملئ الشيء",
+    "answer": "غمر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "1aa20e0e-1a36-49a4-85a7-1c8e9cdde82a": {
+    "word": "جمر",
+    "hint": "حديث الليل",
+    "answer": "سمر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "587221d7-08ef-46ef-9b6e-0c86bf15faae": {
+    "word": "فرج",
+    "hint": "ارتفع وعلا",
+    "answer": "عرج",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "3e0c9240-0911-4573-a0aa-5ad696240fd6": {
+    "word": "فيض",
+    "hint": "قلة الماء",
+    "answer": "غيض",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "9c9b44c3-297d-44a1-a225-068c62f340b8": {
+    "word": "بئر",
+    "hint": "اول كل شيء",
+    "answer": "بكر",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "d90466f6-e571-4c05-84f0-c2559e0fdb5b": {
+    "word": "زور",
+    "hint": "جمال العين",
+    "answer": "حور",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  },
+  "5739d7cf-2b50-44ae-9297-cf5384497440": {
+    "word": "غيب",
+    "hint": "نار الصدر",
+    "answer": "غيظ",
+    "difficulty": "hard",
+    "active": true,
+    "created_at": 1778345848725
+  }
+}

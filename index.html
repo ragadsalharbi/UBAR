@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>عُبار — اللوبي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- All screen HTML is injected here by js/app.js -->
+  <div id="app"></div>
+
+  <!-- Rotate prompt — shown by CSS when lobby is active on mobile portrait -->
+  <div id="screen-rotate">
+    <div class="rotate-overlay">
+      <div class="rotate-icon">
+        <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true">
+          <rect x="20" y="10" width="32" height="52" rx="6" stroke="#f0c060" stroke-width="3"/>
+          <circle cx="36" cy="55" r="3" fill="#f0c060"/>
+          <path d="M54 24 Q68 8 68 36" stroke="#d4a843" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <polyline points="64,20 68,36 74,26" stroke="#d4a843" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+      </div>
+      <p class="rotate-text">أدِر جهازك أفقيًا</p>
+      <p class="rotate-subtext">يعمل اللوبي في الوضع الأفقي فقط</p>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

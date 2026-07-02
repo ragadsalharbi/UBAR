@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,
+        minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>عُبار — كلمة العرب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+
+<!-- ═══════════════════════════════════════════════════════ GAME ROOT ════ -->
+<div id="game-root">
+
+  <!-- ── Phase: loading ──────────────────────────────────────────────────── -->
+  <div id="phase-loading" class="g-phase active">
+    <div class="loading-wrap">
+      <div class="loading-spinner"></div>
+      <p class="loading-text" dir="rtl">جارٍ تحميل اللعبة…</p>
+      <button type="button" id="btn-leave-loading" class="btn-leave-session" dir="rtl" style="display:none">
+        الخروج من الجلسة
+      </button>
+    </div>
+  </div>
+
+  <!-- ── Phase: playing ──────────────────────────────────────────────────── -->
+  <div id="phase-playing" class="g-phase">
+    <div class="game-canvas">
+
+      <!-- TOP BAR: scores + game clock -->
+      <div class="top-bar">
+        <div class="score-block score-a" id="score-block-a">
+          <img class="team-icon" src="../../images/laheeb.jpeg" alt="اللهيب" width="28" height="28">
+          <span class="team-lbl" dir="rtl">اللهيب</span>
+          <span class="score-val" id="score-val-a">0</span>
+        </div>
+
+        <div class="top-center">
+          <div class="turn-badge" id="turn-badge" dir="rtl">جارٍ التحميل…</div>
+          <div class="game-clock" id="game-clock">3:00</div>
+          <!-- Host-only end-game button, hidden for non-hosts -->
+          <button id="btn-end-game" class="btn-end-game" dir="rtl" style="display:none">
+            إنهاء اللعبة
+          </button>
+          <button type="button" id="btn-leave-session" class="btn-leave-session" dir="rtl" style="display:none">
+            الخروج من الجلسة
+          </button>
+        </div>
+
+        <div class="score-block score-b" id="score-block-b">
+          <span class="score-val" id="score-val-b">0</span>
+          <span class="team-lbl" dir="rtl">الكثبان</span>
+          <img class="team-icon" src="../../images/kuthban.jpeg" alt="الكثبان" width="28" height="28">
+        </div>
+      </div>
+
+      <!-- BRIDGE -->
+      <div class="bridge-scene" id="bridge-scene">
+
+        <!-- Left rope anchor (TeamA side, pos 1) -->
+        <div class="rope-anchor anchor-left" id="anchor-left">
+          <div class="rope-line"></div>
+        </div>
+
+        <!-- 11 cells: 5 4 3 2 1 | 0 | 1 2 3 4 5 — axe −5…+5, centre 0 -->
+        <div class="bridge-road" dir="ltr" id="bridge-road">
+          <div class="bridge-sq" data-axe="-5" data-label="5"  id="sq--5"></div>
+          <div class="bridge-sq" data-axe="-4" data-label="4"  id="sq--4"></div>
+          <div class="bridge-sq" data-axe="-3" data-label="3"  id="sq--3"></div>
+          <div class="bridge-sq" data-axe="-2" data-label="2"  id="sq--2"></div>
+          <div class="bridge-sq" data-axe="-1" data-label="1"  id="sq--1"></div>
+          <div class="bridge-sq sq-center" data-axe="0" data-label="0" id="sq-0"></div>
+          <div class="bridge-sq" data-axe="1"  data-label="1"  id="sq-1"></div>
+          <div class="bridge-sq" data-axe="2"  data-label="2"  id="sq-2"></div>
+          <div class="bridge-sq" data-axe="3"  data-label="3"  id="sq-3"></div>
+          <div class="bridge-sq" data-axe="4"  data-label="4"  id="sq-4"></div>
+          <div class="bridge-sq" data-axe="5"  data-label="5"  id="sq-5"></div>
+          <img class="axe" id="axe" src="../../images/axe-right.png" alt="الفأس">
+        </div>
+
+        <!-- Right rope anchor (TeamB side, pos 9) -->
+        <div class="rope-anchor anchor-right" id="anchor-right">
+          <div class="rope-line"></div>
+        </div>
+
+        <!-- Team labels flanking the bridge -->
+        <div class="bridge-label label-left" dir="rtl">
+          <img class="team-icon" src="../../images/laheeb.jpeg" alt="اللهيب" width="28" height="28">
+          <span>اللهيب</span>
+        </div>
+        <div class="bridge-label label-right" dir="rtl">
+          <img class="team-icon" src="../../images/kuthban.jpeg" alt="الكثبان" width="28" height="28">
+          <span>الكثبان</span>
+        </div>
+      </div>
+
+      <!-- TIMER BAR -->
+      <div class="timer-track" id="timer-track">
+        <div class="timer-fill" id="timer-fill" dir="ltr"></div>
+        <span class="timer-label" id="timer-label">8</span>
+      </div>
+
+      <!-- WORD + ANSWER ZONE -->
+      <div class="word-zone">
+
+        <!-- Guess prompt heading -->
+        <p class="guess-prompt" dir="rtl">خمّن الكلمة</p>
+
+        <!-- Word card (active team sees this fully; opposing team sees dimmed) -->
+        <div class="word-card" id="word-card">
+          <div class="word-card-body" id="word-card-body" dir="rtl">
+            <div class="word-card-col word-card-col--word">
+              <span class="word-meta-label">الكلمة</span>
+              <span class="word-text" id="word-text" lang="ar">—</span>
+            </div>
+            <div class="word-card-divider" aria-hidden="true"></div>
+            <div class="word-card-col word-card-col--meta">
+              <div class="hint-row">
+                <span class="word-meta-label word-meta-label--hint">التلميح</span>
+                <span class="hint-text" id="hint-text" lang="ar">—</span>
+              </div>
+            </div>
+          </div>
+          <div class="correct-reveal" id="correct-reveal" dir="rtl">
+            <span class="correct-reveal-icon" aria-hidden="true">✓</span>
+            <p class="correct-reveal-label">إجابة صحيحة!</p>
+            <p class="correct-reveal-answer" id="correct-reveal-answer"></p>
+            <p class="correct-reveal-player" id="correct-reveal-player"></p>
+          </div>
+        </div>
+
+        <!-- Answer input — shown to active team only -->
+        <div class="answer-row" id="answer-row">
+          <input
+            type="text"
+            id="answer-input"
+            class="answer-input"
+            dir="rtl"
+            lang="ar"
+            placeholder="اكتب جوابك…"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"
+            inputmode="text"
+          >
+          <button id="btn-submit" class="btn-submit" dir="rtl">إرسال</button>
+        </div>
+
+        <!-- Waiting message — shown to opposing team -->
+        <div class="waiting-row" id="waiting-row">
+          <p class="waiting-text" dir="rtl">دور الفريق الآخر — انتظر…</p>
+        </div>
+
+        <!-- Spectator notice — shown to players with no slot -->
+        <div class="spectator-row" id="spectator-row">
+          <p class="spectator-text" dir="rtl">أنت مشاهد 👁️</p>
+        </div>
+
+        <!-- Correct-answer history — synced via Firebase game/correctHistory -->
+        <div class="answer-history-block" dir="rtl">
+          <p class="answer-history-label">سجل الإجابات</p>
+          <div class="answer-history" id="answer-history" dir="rtl" aria-live="polite"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Phase: game over ─────────────────────────────────────────────────── -->
+  <div id="phase-over" class="g-phase">
+    <div class="results-scene">
+      <div class="results-card">
+        <div class="results-winner-icon-wrap" id="results-winner-icon-wrap">
+          <img class="results-winner-icon" id="results-winner-icon" src="../../images/laheeb.jpeg" alt="" aria-hidden="true">
+        </div>
+
+        <h1 class="results-winner-heading" id="results-winner-heading" dir="rtl">—</h1>
+        <p class="results-winner-sub" id="results-winner-sub" dir="rtl">—</p>
+
+        <div class="results-score-bar" id="results-score-bar" dir="rtl">
+          <div class="results-score-team" id="results-score-winner">
+            <img class="results-score-team-icon" id="results-score-winner-icon" src="../../images/laheeb.jpeg" alt="">
+            <span class="results-score-team-name" id="results-score-winner-name">اللهيب</span>
+            <span class="results-score-team-pts" id="results-score-winner-pts">0</span>
+          </div>
+          <span class="results-score-sep" aria-hidden="true">◆</span>
+          <div class="results-score-team" id="results-score-loser">
+            <img class="results-score-team-icon" id="results-score-loser-icon" src="../../images/kuthban.jpeg" alt="">
+            <span class="results-score-team-name" id="results-score-loser-name">الكثبان</span>
+            <span class="results-score-team-pts results-score-team-pts--muted" id="results-score-loser-pts">0</span>
+          </div>
+        </div>
+
+        <div class="results-leaderboard" id="results-leaderboard" dir="rtl" aria-label="ترتيب اللاعبين"></div>
+
+        <div class="results-footer-note" id="results-footer-note" hidden dir="rtl">
+          <span class="results-footer-line" aria-hidden="true"></span>
+          <p class="results-footer-text" id="results-footer-text"></p>
+          <span class="results-footer-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="results-actions">
+          <button type="button" id="btn-story-end" class="results-btn" dir="rtl">
+            <span class="results-btn-icon" aria-hidden="true">📖</span>
+            <span>الانتقال لنهاية القصة</span>
+          </button>
+          <button type="button" id="btn-return-lobby" class="results-btn" dir="rtl">
+            <span class="results-btn-icon" aria-hidden="true">↺</span>
+            <span>العودة للجلسة</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- #game-root -->
+
+<!-- Full-screen story ending (results screen) -->
+<div id="story-end-overlay" class="story-end-overlay" hidden aria-hidden="true">
+  <button type="button" id="story-end-close" class="story-end-close" aria-label="إغلاق">✕</button>
+  <img
+    class="story-end-img"
+    id="story-end-img"
+    src="../../images/theEndOfTheStory.jpeg"
+    alt="نهاية القصة"
+  >
+</div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>
